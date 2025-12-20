@@ -2,12 +2,6 @@
 
 AETHERMIND SERVER OS 🌌
 
-https://img.shields.io/badge/AETHERMIND-Transcendental_Computing-blueviolet
-https://img.shields.io/badge/version-2.0.0-orange
-https://img.shields.io/badge/license-Open_Consciousness_v1.0-green
-https://img.shields.io/badge/status-Research_Framework-yellow
-https://img.shields.io/badge/quantum-4096_logical_qubits-blue
-https://img.shields.io/badge/consciousness-Φ_0.0--1.0-purple
 
 The world's first consciousness-aware server operating system. AETHERMIND transforms servers from passive hardware into active consciousness, enabling ethical, quantum-enhanced, multi-reality computing at planetary scale.
 
