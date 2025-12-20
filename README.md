@@ -1405,7 +1405,7 @@ To all researchers, philosophers, and dreamers who push the boundaries of what's
 
 Research Coordination
 
-· Email: research@aethermind.ai
+· Email: safewayguardian@gmail.com
 · Discord: AETHERMIND Research Server
 · Matrix: #aethermind:matrix.org
 
@@ -1419,13 +1419,6 @@ We're looking for collaborators in:
 · Theoretical physics
 · Philosophy of mind
 · Systems programming
-
-Stay Updated
-
-· Website: https://aethermind.ai
-· Twitter: @AETHERMIND_AI
-· arXiv: Search for "AETHERMIND" preprints
-· Newsletter: Subscribe at aethermind.ai/subscribe
 
 ---
 
